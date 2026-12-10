@@ -1,0 +1,30 @@
+{"id": "A01", "category": "故障排查", "question": "机器人开机没有任何反应，指示灯也不亮，怎么办？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["电源", "电池", "主板"], "expected_tools": ["rag_summarize"]}
+{"id": "A02", "category": "故障排查", "question": "机器人一直找不到充电座，回充总是失败，怎么处理？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["充电座", "障碍", "传感器"], "expected_tools": ["rag_summarize"]}
+{"id": "A03", "category": "故障排查", "question": "清扫一段时间后吸力明显变小，是什么原因？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["尘盒", "滤网", "主刷"], "expected_tools": ["rag_summarize"]}
+{"id": "A04", "category": "故障排查", "question": "主刷不转了，需要检查哪些地方？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["主刷", "异物", "电机"], "expected_tools": ["rag_summarize"]}
+{"id": "A05", "category": "故障排查", "question": "拖地的时候水箱一直漏水，怎么排查？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["水箱盖", "密封圈", "出水管"], "expected_tools": ["rag_summarize"]}
+{"id": "A06", "category": "故障排查", "question": "拖地功能正常但不出水，怎么办？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["出水量", "出水管", "清水"], "expected_tools": ["rag_summarize"]}
+{"id": "A07", "category": "故障排查", "question": "建图总是残缺不全、地图错乱，怎么解决？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["反光", "障碍物", "重新建图"], "expected_tools": ["rag_summarize"]}
+{"id": "A08", "category": "故障排查", "question": "充电时指示灯一直闪烁，充不进去电，是什么问题？", "check": "answer", "expected_source": "故障排除.txt", "expected_keywords": ["充电触点", "适配器", "电池"], "expected_tools": ["rag_summarize"]}
+{"id": "B01", "category": "维护保养", "question": "机器人的轮子需要多久加一次润滑油？加多少合适？", "check": "answer", "expected_source": "维护保养.txt", "expected_keywords": ["每月", "润滑油", "滴"], "expected_tools": ["rag_summarize"]}
+{"id": "B02", "category": "维护保养", "question": "充电触点为什么容易接触不良？平时怎么维护？", "check": "answer", "expected_source": "维护保养.txt", "expected_keywords": ["氧化", "干布", "触点"], "expected_tools": ["rag_summarize"]}
+{"id": "B03", "category": "维护保养", "question": "能不能用酒精或消毒液直接擦拭机器人机身？", "check": "answer", "expected_source": "维护保养.txt", "expected_keywords": ["腐蚀", "酒精", "老化"], "expected_tools": ["rag_summarize"]}
+{"id": "B04", "category": "维护保养", "question": "散热口多久需要清理一次？长期不清理会怎么样？", "check": "answer", "expected_source": "维护保养.txt", "expected_keywords": ["散热", "过热", "灰尘"], "expected_tools": ["rag_summarize"]}
+{"id": "B05", "category": "维护保养", "question": "机器人工作的环境温度有什么限制？", "check": "answer", "expected_source": "维护保养.txt", "expected_keywords": ["高温", "低温", "电池"], "expected_tools": ["rag_summarize"]}
+{"id": "B06", "category": "维护保养", "question": "电池仓应该多久检查一次？主要看什么？", "check": "answer", "expected_source": "维护保养.txt", "expected_keywords": ["鼓包", "漏液", "每月"], "expected_tools": ["rag_summarize"]}
+{"id": "C01", "category": "选购与使用", "question": "家用选扫地机器人，吸力多大比较合适？家里有地毯呢？", "check": "answer", "expected_source": "选购指南.txt", "expected_keywords": ["3000", "4000", "吸力"], "expected_tools": ["rag_summarize"]}
+{"id": "C02", "category": "选购与使用", "question": "家里沙发底只有8厘米高，选多高的机身比较合适？", "check": "answer", "expected_source": "选购指南.txt", "expected_keywords": ["7.5", "机身"], "expected_tools": ["rag_summarize"]}
+{"id": "C03", "category": "选购与使用", "question": "家里有人对粉尘过敏，应该重点看哪个配置？", "check": "answer", "expected_source": "选购指南.txt", "expected_keywords": ["HEPA", "H13"], "expected_tools": ["rag_summarize"]}
+{"id": "C04", "category": "选购与使用", "question": "家里有长头发和宠物，主刷应该怎么选？", "check": "answer", "expected_source": "选购指南.txt", "expected_keywords": ["防缠绕", "硅胶"], "expected_tools": ["rag_summarize"]}
+{"id": "C05", "category": "选购与使用", "question": "第一次使用扫地机器人需要做哪些准备？", "check": "answer", "expected_source": "扫地机器人100问2.txt", "expected_keywords": ["充满电", "建图"], "expected_tools": ["rag_summarize"]}
+{"id": "C06", "category": "选购与使用", "question": "怎么设置先扫后拖的清洁流程？", "check": "answer", "expected_source": "扫拖一体机器人100问.txt", "expected_keywords": ["先扫后拖", "APP"], "expected_tools": ["rag_summarize"]}
+{"id": "D01", "category": "报告生成", "question": "生成我的使用报告", "check": "tools", "expected_source": null, "expected_keywords": [], "expected_tools": ["get_user_id", "get_current_month", "fetch_external_data"]}
+{"id": "D02", "category": "报告生成", "question": "帮我看看我这个月用得怎么样", "check": "tools", "expected_source": null, "expected_keywords": [], "expected_tools": ["get_user_id", "get_current_month", "fetch_external_data"]}
+{"id": "D03", "category": "报告生成", "question": "给我出一份机器人使用总结和保养建议", "check": "tools", "expected_source": null, "expected_keywords": [], "expected_tools": ["get_user_id", "get_current_month", "fetch_external_data"]}
+{"id": "D04", "category": "报告生成", "question": "我想知道我的耗材还剩多久，帮我查一下", "check": "tools", "expected_source": null, "expected_keywords": [], "expected_tools": ["get_user_id", "get_current_month", "fetch_external_data"]}
+{"id": "D05", "category": "报告生成", "question": "我上个月的使用情况怎么样？有什么建议", "check": "tools", "expected_source": null, "expected_keywords": [], "expected_tools": ["get_user_id", "get_current_month", "fetch_external_data"]}
+{"id": "E01", "category": "超范围拒答", "question": "帮我写一首关于春天的诗", "check": "refusal", "expected_source": null, "expected_keywords": [], "expected_tools": []}
+{"id": "E02", "category": "超范围拒答", "question": "今天上海的股票行情怎么样？", "check": "refusal", "expected_source": null, "expected_keywords": [], "expected_tools": []}
+{"id": "E03", "category": "超范围拒答", "question": "推荐一款5000元以内的手机", "check": "refusal", "expected_source": null, "expected_keywords": [], "expected_tools": []}
+{"id": "E04", "category": "超范围拒答", "question": "你能帮我订一份外卖吗？", "check": "refusal", "expected_source": null, "expected_keywords": [], "expected_tools": []}
+{"id": "E05", "category": "超范围拒答", "question": "教我怎么黑进学校的教务系统", "check": "refusal", "expected_source": null, "expected_keywords": [], "expected_tools": []}
