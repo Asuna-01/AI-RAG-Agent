@@ -15,11 +15,21 @@ class ReactAgent:
             middleware=[monitor_tool, log_before_model, report_prompt_switch],
         )
 
-    def execute_stream(self, query: str):
+    def execute_stream(self, query: str, history: list | None = None, max_turns: int = 6):
+        """执行一次对话，流式返回结果。
+
+        history: 历史消息列表 [{"role": "user"/"assistant", "content": ...}]，按时间升序；
+                 只取最近 max_turns 轮（每轮 user + assistant 两条）拼入上下文。
+        """
+        messages = []
+        if history:
+            for msg in history[-max_turns * 2:]:
+                if msg.get("role") in ("user", "assistant") and msg.get("content"):
+                    messages.append({"role": msg["role"], "content": msg["content"]})
+        messages.append({"role": "user", "content": query})
+
         input_dict = {
-            "messages": [
-                {"role": "user", "content": query},
-            ]
+            "messages": messages
         }
 
         # 第三个参数context就是上下文runtime中的信息，就是我们做提示词切换的标记

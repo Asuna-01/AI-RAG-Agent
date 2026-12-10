@@ -26,7 +26,10 @@ if prompt:
 
     response_messages = []
     with st.spinner("智能客服思考中..."):
-        res_stream = st.session_state["agent"].execute_stream(prompt)
+        # 传入最近对话历史（不含刚追加的当前问题），支持多轮追问
+        res_stream = st.session_state["agent"].execute_stream(
+            prompt, history=st.session_state["message"][:-1]
+        )
 
         def capture(generator, cache_list):
             for chunk in generator:
