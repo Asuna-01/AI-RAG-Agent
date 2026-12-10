@@ -42,9 +42,8 @@ class VectorStoreService:
                 return False    # md5 文件不存在
 
             with open(get_abs_path(chroma_conf["md5_hex_store"]), "r", encoding="utf-8") as f:
-                for line in f.readline():
-                    line = line.strip()
-                    if line == md5_for_check:
+                for line in f:  # 逐行读取文件；此前误写为 for line in f.readline() 会逐字符遍历，导致去重永远失效
+                    if line.strip() == md5_for_check:
                         return True  # md5 存在
                 return False  # md5 没处理过
 
