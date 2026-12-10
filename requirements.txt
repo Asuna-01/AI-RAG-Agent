@@ -1,0 +1,11 @@
+# AI 大模型 RAG 与智能体开发 —— 直接依赖（Python 3.11）
+langchain==1.5.2
+langchain-core==1.8.4
+langchain-openai==1.8.5
+langchain-community==0.4.2
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+dashscope==2.1.1
+streamlit==1.67.0
+PyYAML==6.0.4
+pypdf==7.2.0
