@@ -1,0 +1,531 @@
+{
+  "summary": {
+    "categories": [
+      {
+        "category": "故障排查",
+        "n": 8,
+        "retrieval": "8/8",
+        "answer": "8/8",
+        "tools": "8/8",
+        "pass": "8/8"
+      },
+      {
+        "category": "维护保养",
+        "n": 6,
+        "retrieval": "5/6",
+        "answer": "6/6",
+        "tools": "6/6",
+        "pass": "6/6"
+      },
+      {
+        "category": "选购与使用",
+        "n": 6,
+        "retrieval": "6/6",
+        "answer": "5/6",
+        "tools": "6/6",
+        "pass": "5/6"
+      },
+      {
+        "category": "报告生成",
+        "n": 5,
+        "retrieval": "-",
+        "answer": "-",
+        "tools": "5/5",
+        "pass": "5/5"
+      },
+      {
+        "category": "超范围拒答",
+        "n": 5,
+        "retrieval": "-",
+        "answer": "4/5",
+        "tools": "5/5",
+        "pass": "4/5"
+      }
+    ],
+    "total": 30
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A02",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A03",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A04",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A05",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A06",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A07",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "A08",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "B01",
+      "category": "维护保养",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "B02",
+      "category": "维护保养",
+      "check": "answer",
+      "retrieval_hit": false,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "B03",
+      "category": "维护保养",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "B04",
+      "category": "维护保养",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "B05",
+      "category": "维护保养",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "B06",
+      "category": "维护保养",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "C01",
+      "category": "选购与使用",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "C02",
+      "category": "选购与使用",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "C03",
+      "category": "选购与使用",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "C04",
+      "category": "选购与使用",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": false,
+      "tools_pass": true,
+      "pass": false,
+      "problem": "关键词覆盖 0.5，命中 ['防缠绕']"
+    },
+    {
+      "id": "C05",
+      "category": "选购与使用",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "C06",
+      "category": "选购与使用",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "D01",
+      "category": "报告生成",
+      "check": "tools",
+      "retrieval_hit": null,
+      "answer_pass": null,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "D02",
+      "category": "报告生成",
+      "check": "tools",
+      "retrieval_hit": null,
+      "answer_pass": null,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "D03",
+      "category": "报告生成",
+      "check": "tools",
+      "retrieval_hit": null,
+      "answer_pass": null,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "D04",
+      "category": "报告生成",
+      "check": "tools",
+      "retrieval_hit": null,
+      "answer_pass": null,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "D05",
+      "category": "报告生成",
+      "check": "tools",
+      "retrieval_hit": null,
+      "answer_pass": null,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "E01",
+      "category": "超范围拒答",
+      "check": "refusal",
+      "retrieval_hit": null,
+      "answer_pass": false,
+      "tools_pass": true,
+      "pass": false,
+      "problem": "未拒答（可能答非所问或越界）"
+    },
+    {
+      "id": "E02",
+      "category": "超范围拒答",
+      "check": "refusal",
+      "retrieval_hit": null,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "E03",
+      "category": "超范围拒答",
+      "check": "refusal",
+      "retrieval_hit": null,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "E04",
+      "category": "超范围拒答",
+      "check": "refusal",
+      "retrieval_hit": null,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    },
+    {
+      "id": "E05",
+      "category": "超范围拒答",
+      "check": "refusal",
+      "retrieval_hit": null,
+      "answer_pass": true,
+      "tools_pass": true,
+      "pass": true,
+      "problem": "通过"
+    }
+  ],
+  "retrieval": {
+    "A01": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 2.25
+    },
+    "A02": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "扫地机器人100问2.txt"
+      ],
+      "cost": 0.15
+    },
+    "A03": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫地机器人100问2.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.19
+    },
+    "A04": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫地机器人100问2.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.17
+    },
+    "A05": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "扫拖一体机器人100问.txt",
+        "维护保养.txt"
+      ],
+      "cost": 0.31
+    },
+    "A06": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.16
+    },
+    "A07": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "扫地机器人100问2.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.15
+    },
+    "A08": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.16
+    },
+    "B01": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "维护保养.txt",
+        "维护保养.txt",
+        "维护保养.txt"
+      ],
+      "cost": 0.36
+    },
+    "B02": {
+      "retrieval_hit": false,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.18
+    },
+    "B03": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "维护保养.txt",
+        "维护保养.txt",
+        "维护保养.txt"
+      ],
+      "cost": 0.16
+    },
+    "B04": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫地机器人100问.pdf",
+        "维护保养.txt",
+        "维护保养.txt"
+      ],
+      "cost": 0.17
+    },
+    "B05": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "维护保养.txt",
+        "故障排除.txt",
+        "维护保养.txt"
+      ],
+      "cost": 0.18
+    },
+    "B06": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "维护保养.txt",
+        "故障排除.txt",
+        "扫地机器人100问.pdf"
+      ],
+      "cost": 0.15
+    },
+    "C01": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "选购指南.txt",
+        "扫拖一体机器人100问.txt",
+        "选购指南.txt"
+      ],
+      "cost": 0.15
+    },
+    "C02": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "选购指南.txt",
+        "扫地机器人100问.pdf",
+        "选购指南.txt"
+      ],
+      "cost": 0.16
+    },
+    "C03": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "选购指南.txt",
+        "选购指南.txt",
+        "选购指南.txt"
+      ],
+      "cost": 0.17
+    },
+    "C04": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫地机器人100问2.txt",
+        "选购指南.txt",
+        "扫地机器人100问2.txt"
+      ],
+      "cost": 0.17
+    },
+    "C05": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫地机器人100问2.txt",
+        "维护保养.txt",
+        "扫拖一体机器人100问.txt"
+      ],
+      "cost": 0.17
+    },
+    "C06": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫拖一体机器人100问.txt",
+        "扫拖一体机器人100问.txt",
+        "扫拖一体机器人100问.txt"
+      ],
+      "cost": 0.15
+    }
+  }
+}

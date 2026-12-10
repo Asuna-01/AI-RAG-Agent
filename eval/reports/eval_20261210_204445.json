@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "categories": [
+      {
+        "category": "故障排查",
+        "n": 3,
+        "retrieval": "3/3",
+        "answer": "-",
+        "tools": "-",
+        "pass": "-"
+      }
+    ],
+    "total": 3
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": null,
+      "tools_pass": null,
+      "pass": null,
+      "problem": "未执行端到端评测"
+    },
+    {
+      "id": "A02",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": null,
+      "tools_pass": null,
+      "pass": null,
+      "problem": "未执行端到端评测"
+    },
+    {
+      "id": "A03",
+      "category": "故障排查",
+      "check": "answer",
+      "retrieval_hit": true,
+      "answer_pass": null,
+      "tools_pass": null,
+      "pass": null,
+      "problem": "未执行端到端评测"
+    }
+  ],
+  "retrieval": {
+    "A01": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 2.97
+    },
+    "A02": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "故障排除.txt",
+        "故障排除.txt",
+        "扫地机器人100问2.txt"
+      ],
+      "cost": 0.14
+    },
+    "A03": {
+      "retrieval_hit": true,
+      "retrieved": [
+        "扫地机器人100问2.txt",
+        "故障排除.txt",
+        "故障排除.txt"
+      ],
+      "cost": 0.14
+    }
+  }
+}
